@@ -1,0 +1,14 @@
+C:\Users\Kun\RiderProjects\BaiTapBuoi9\BaiTapBuoi9\bin\Debug\net9.0\BaiTapBuoi9.exe
+C:\Users\Kun\RiderProjects\BaiTapBuoi9\BaiTapBuoi9\bin\Debug\net9.0\BaiTapBuoi9.deps.json
+C:\Users\Kun\RiderProjects\BaiTapBuoi9\BaiTapBuoi9\bin\Debug\net9.0\BaiTapBuoi9.runtimeconfig.json
+C:\Users\Kun\RiderProjects\BaiTapBuoi9\BaiTapBuoi9\bin\Debug\net9.0\BaiTapBuoi9.dll
+C:\Users\Kun\RiderProjects\BaiTapBuoi9\BaiTapBuoi9\bin\Debug\net9.0\BaiTapBuoi9.pdb
+C:\Users\Kun\RiderProjects\BaiTapBuoi9\BaiTapBuoi9\obj\Debug\net9.0\BaiTapBuoi9.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Kun\RiderProjects\BaiTapBuoi9\BaiTapBuoi9\obj\Debug\net9.0\BaiTapBuoi9.AssemblyInfoInputs.cache
+C:\Users\Kun\RiderProjects\BaiTapBuoi9\BaiTapBuoi9\obj\Debug\net9.0\BaiTapBuoi9.AssemblyInfo.cs
+C:\Users\Kun\RiderProjects\BaiTapBuoi9\BaiTapBuoi9\obj\Debug\net9.0\BaiTapBuoi9.csproj.CoreCompileInputs.cache
+C:\Users\Kun\RiderProjects\BaiTapBuoi9\BaiTapBuoi9\obj\Debug\net9.0\BaiTapBuoi9.dll
+C:\Users\Kun\RiderProjects\BaiTapBuoi9\BaiTapBuoi9\obj\Debug\net9.0\refint\BaiTapBuoi9.dll
+C:\Users\Kun\RiderProjects\BaiTapBuoi9\BaiTapBuoi9\obj\Debug\net9.0\BaiTapBuoi9.pdb
+C:\Users\Kun\RiderProjects\BaiTapBuoi9\BaiTapBuoi9\obj\Debug\net9.0\BaiTapBuoi9.genruntimeconfig.cache
+C:\Users\Kun\RiderProjects\BaiTapBuoi9\BaiTapBuoi9\obj\Debug\net9.0\ref\BaiTapBuoi9.dll
